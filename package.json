@@ -1,0 +1,9 @@
+{
+  "name": "linux-command-simulator",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/shell.test.js",
+    "serve": "python -m http.server 8080"
+  }
+}

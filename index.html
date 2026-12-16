@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>리눅스 명령어 훈련장</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1><b id="home" role="link" tabindex="0" title="처음 화면으로">리눅스 명령어 훈련장</b></h1>
+  <nav id="ostabs" aria-label="OS 선택"></nav>
+  <button id="reset" type="button">처음 상태로</button>
+</header>
+<p id="notice" hidden></p>
+<main>
+  <section class="win" aria-label="터미널">
+    <div class="titlebar"><span id="wlogo"></span><span id="wtitle"></span><span id="wmeta"></span></div>
+    <div id="screen">
+      <div id="out"></div>
+      <div id="line"><span id="ps1"></span><input id="in" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="명령 입력"></div>
+    </div>
+    <div id="status"></div>
+  </section>
+  <aside id="ref" aria-label="명령어 참고"></aside>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
